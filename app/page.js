@@ -70,7 +70,7 @@ export default function Home() {
                         <p className="mt-2 text-sm text-[var(--muted)]">Экспертных правил</p>
                     </div>
                     <div>
-                        <p className="font-serif text-4xl text-[var(--accent)]">2–4</p>
+                        <p className="font-serif text-4xl text-[var(--accent)]">3–6</p>
                         <p className="mt-2 text-sm text-[var(--muted)]">Вопроса до рекомендации</p>
                     </div>
                 </div>

@@ -79,10 +79,10 @@ export default function ConsultationPage() {
                                 <p className="text-xs font-semibold tracking-widest text-[var(--accent)]">
                                     ВОПРОС {String(answers.length + 1).padStart(2, "0")}
                                 </p>
-                                <p className="text-sm text-[var(--muted)]">До 4 вопросов</p>
+                                <p className="text-sm text-[var(--muted)]">До 6 вопросов</p>
                             </div>
                             <div className="mb-8 flex gap-2">
-                                {[0, 1, 2, 3].map((step) => (
+                                {[0, 1, 2, 3, 4, 5].map((step) => (
                                     <div key={step} className={`h-1 flex-1 rounded-full ${step <= answers.length ? "bg-[var(--accent)]" : "bg-[#eee8df]"}`} />
                                 ))}
                             </div>
@@ -102,7 +102,7 @@ export default function ConsultationPage() {
                             </div>
                             {question.id !== "Q01" && (
                                 <button onClick={() => setStopped(true)} className="mt-5 flex w-full items-center justify-center gap-2 rounded-xl py-3 text-sm text-[var(--muted)] hover:bg-[var(--background)]">
-                                    <CircleHelp size={18} /> Не знаю / завершить консультацию
+                                    <CircleHelp size={18} /> Не могу определиться
                                 </button>
                             )}
                         </div>
@@ -192,7 +192,7 @@ export default function ConsultationPage() {
                                 <AlertCircle size={36} />
                             </div>
                             <h2 className="mb-4 text-3xl font-bold">Пока не удалось определиться</h2>
-                            <p className="leading-relaxed text-[var(--muted)]">Полученной информации недостаточно для обоснованной рекомендации. Попробуйте пересмотреть свои ответы или начните консультацию заново.</p>
+                            <p className="leading-relaxed text-[var(--muted)]">Полученной информации недостаточно или подходящего блюда нет в нашей базе. Попробуйте пересмотреть свои ответы или начните консультацию заново.</p>
                         </div>
                     )}
 

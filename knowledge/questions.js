@@ -1,171 +1,98 @@
-
-// База вопросов экспертной системы
-// "Виртуальный официант"
-
+// Виртуальный официант. Вопросы и исходные факты.
 export const questions = [
-
-    // НАЧАЛЬНЫЙ ВОПРОС
-
     {
         id: "Q01",
-        text: "Насколько сильно вы сейчас голодны?",
+        text: "Насколько вы сейчас голодны?",
         conditions: {},
         fact: "hunger",
         options: [
-            {
-                label: "Сильно голоден, хочу полноценно поесть",
-                value: "high"
-            },
-            {
-                label: "Умеренно голоден",
-                value: "medium"
-            },
-            {
-                label: "Хочу немного перекусить",
-                value: "snack"
-            },
-            {
-                label: "Не могу определиться",
-                value: "unknown"
-            }
+            { label: "Очень голоден", value: "high" },
+            { label: "Умеренно голоден", value: "medium" },
+            { label: "Хочу перекусить", value: "snack" },
+            { label: "Не могу определиться", value: "unknown" }
         ]
     },
-
-    // ВЕТВЬ A. СИЛЬНЫЙ ГОЛОД
-
     {
         id: "Q02",
-        text: "Хотите избежать тяжести после еды?",
+        text: "Важно ли избежать тяжести после еды?",
         conditions: { P01: true },
         fact: "heaviness",
         options: [
-            {
-                label: "Да, хочется сытно поесть без чрезмерной тяжести",
-                value: "avoid"
-            },
-            {
-                label: "Тяжелая пища допустима",
-                value: "allow"
-            }
+            { label: "Да, важно", value: "avoid" },
+            { label: "Нет, это не принципиально", value: "allow" }
         ]
     },
     {
         id: "Q03",
-        text: "Насколько важно попробовать что-нибудь новое?",
+        text: "Хочется попробовать что-то новое?",
         conditions: { P04: true },
         fact: "novelty",
         options: [
-            {
-                label: "Хочется разнообразия, но боюсь разочароваться",
-                value: "careful"
-            },
-            {
-                label: "Новизна не является приоритетом",
-                value: "notImportant"
-            }
+            { label: "Да, хочется разнообразия", value: "careful" },
+            { label: "Нет, хочется привычной еды", value: "notImportant" }
         ]
     },
     {
         id: "Q04",
-        text: "Что именно хотелось бы изменить в привычной еде?",
+        text: "Что хотелось бы изменить в привычной еде?",
         conditions: { P06: true },
         fact: "noveltyProfile",
         options: [
-            {
-                label: "Попробовать новые вкусовые сочетания со знакомой основой. Умеренная острота и специи допустимы",
-                value: "newTaste"
-            },
-            {
-                label: "Попробовать другой формат блюда, сохранив привычный мясной вкус и сочность",
-                value: "newFormat"
-            }
+            { label: "Вкус", value: "newTaste" },
+            { label: "Формат блюда", value: "newFormat" }
         ]
     },
     {
         id: "Q05",
-        text: "За счет чего хотелось бы насытиться?",
+        text: "Какой формат сытного блюда вам ближе?",
         conditions: { P07: true },
         fact: "fillingProfile",
         options: [
-            {
-                label: "Преимущественно за счет мяса, без теста и плотного гарнира",
-                value: "meatWithoutDough"
-            },
-            {
-                label: "За счет сочетания мягкого теста и сочной мясной начинки",
-                value: "juicyFilling"
-            }
+            { label: "Мясо без плотного гарнира", value: "meatWithoutDough" },
+            { label: "Мясо в мягком тесте", value: "juicyFilling" },
+            { label: "Другой вариант", value: "other" }
         ]
     },
     {
         id: "Q06",
-        text: "Насколько важна экономия при выборе блюда?",
+        text: "Что важнее при выборе сытного блюда?",
         conditions: { P05: true },
         fact: "economy",
         options: [
-            {
-                label: "Хочу полноценно поесть и потратить как можно меньше",
-                value: "save"
-            },
-            {
-                label: "Готов потратить больше ради желаемого вкуса",
-                value: "tastePriority"
-            }
+            { label: "Сэкономить", value: "save" },
+            { label: "Получить желаемый вкус", value: "tastePriority" }
         ]
     },
     {
         id: "Q07",
-        text: "Что для вас важнее с учетом особенностей доставки?",
+        text: "Что для вас важнее при доставке?",
         conditions: { P08: true },
         fact: "deliveryProfile",
         options: [
-            {
-                label: "Сохранение вкуса и качества блюда после транспортировки важнее",
-                value: "qualityPriority"
-            },
-            {
-                label: "Доставка будет недолгой, хочется мясного и сырного вкуса, небольшое ухудшение текстуры допустимо",
-                value: "burgerCompromise"
-            }
+            { label: "Сохранить качество блюда", value: "qualityPriority" },
+            { label: "Вкус важнее сохранения текстуры", value: "burgerCompromise" }
         ]
     },
     {
         id: "Q08",
-        text: "Какого насыщенного вкуса сейчас больше хочется?",
+        text: "Какой вкус сейчас хочется сильнее?",
         conditions: { P09: true },
         fact: "richTaste",
         options: [
-            {
-                label: "Выраженного сырного и сливочного вкуса",
-                value: "cheese"
-            },
-            {
-                label: "Сочной мясной начинки в мягком тесте",
-                value: "meatFilling"
-            }
+            { label: "Насыщенный сырный", value: "cheese" },
+            { label: "Сочный мясной", value: "meatFilling" },
+            { label: "Другой вкус", value: "other" }
         ]
     },
-
-    // ВЕТВЬ B. УМЕРЕННЫЙ ГОЛОД
-
     {
         id: "Q09",
-        text: "Какое ощущение от еды сейчас кажется наиболее привлекательным?",
+        text: "Какой температуры хочется еду?",
         conditions: { P02: true },
         fact: "mediumProfile",
         options: [
-            {
-                label: "Хочется согреться горячей едой",
-                value: "warm"
-            },
-            {
-                label: "Хочется холодного блюда с нежным вкусом. Рыбные ингредиенты и высокая стоимость допустимы",
-                value: "coldMild"
-            },
-            {
-                label: "Температура блюда не имеет значения",
-                value: "anyTemperature"
-            }
+            { label: "Горячую", value: "warm" },
+            { label: "Прохладную", value: "coldMild" },
+            { label: "Без разницы", value: "anyTemperature" }
         ]
     },
     {
@@ -174,112 +101,225 @@ export const questions = [
         conditions: { P10: true },
         fact: "warmTaste",
         options: [
-            {
-                label: "Нежного, мягкого и спокойного вкуса",
-                value: "mild"
-            },
-            {
-                label: "Ярких и насыщенных вкусовых ощущений",
-                value: "intense"
-            }
+            { label: "Нежного и мягкого", value: "mild" },
+            { label: "Яркого и насыщенного", value: "intense" }
         ]
     },
     {
         id: "Q11",
-        text: "Что важнее: выраженность вкуса или дополнительная сытность?",
+        text: "Что сейчас важнее?",
         conditions: { P12: true },
         fact: "intenseProfile",
         options: [
-            {
-                label: "Яркость вкуса важнее максимальной сытности. Кислота, высокая острота и высокая стоимость допустимы",
-                value: "brightWithoutHeavyMeal"
-            },
-            {
-                label: "Хочется плотного и сытного блюда с насыщенным вкусом и умеренной остротой",
-                value: "denseModerate"
-            }
+            { label: "Яркость вкуса", value: "brightWithoutHeavyMeal" },
+            { label: "Дополнительная сытность", value: "denseModerate" }
         ]
     },
     {
         id: "Q12",
-        text: "Какое вкусовое сочетание вам ближе?",
+        text: "Какой вкус вам ближе?",
         conditions: { P11: true },
         fact: "anyTaste",
         options: [
-            {
-                label: "Нежное рыбно-сливочное сочетание. Высокая стоимость допустима",
-                value: "fishCream"
-            },
-            {
-                label: "Насыщенный мясной вкус по доступной цене. Высокая сытность и тяжесть допустимы",
-                value: "cheapMeat"
-            }
+            { label: "Нежный рыбно-сливочный", value: "fishCream" },
+            { label: "Насыщенный мясной", value: "cheapMeat" },
+            { label: "Другой вкус", value: "other" }
         ]
     },
-
-    // ВЕТВЬ C. ЛЕГКИЙ ПЕРЕКУС
-
     {
         id: "Q13",
-        text: "Чего вам сейчас больше хочется от перекуса?",
+        text: "Какой температуры хочется перекус?",
         conditions: { P03: true },
         fact: "snackProfile",
         options: [
-            {
-                label: "Согреться теплой или горячей пищей",
-                value: "warm"
-            },
-            {
-                label: "Прохладного блюда с нежным рыбным вкусом. Высокая стоимость допустима",
-                value: "coldFish"
-            },
-            {
-                label: "Недорого перекусить плотной пищей без необходимости есть мясо. Температура не принципиальна",
-                value: "cheapMeatless"
-            }
+            { label: "Тёплый или горячий", value: "warm" },
+            { label: "Прохладный", value: "coldFish" },
+            { label: "Без разницы", value: "cheapMeatless" }
         ]
     },
     {
         id: "Q14",
-        text: "Какие ощущения от теплого перекуса предпочтительнее?",
+        text: "Какой формат тёплого перекуса ближе?",
         conditions: { P13: true },
         fact: "warmSnackProfile",
         options: [
-            {
-                label: "Легкая жидкая пища с нежным вкусом",
-                value: "liquid"
-            },
-            {
-                label: "Мягкая плотная пища без мяса",
-                value: "denseMeatless"
-            },
-            {
-                label: "Яркий кислый и острый вкус. Экономия не важна, высокая стоимость допустима",
-                value: "bright"
-            }
+            { label: "Жидкая еда", value: "liquid" },
+            { label: "Плотная еда", value: "denseMeatless" }
         ]
     },
-
-    // ВЕТВЬ D. НЕОПРЕДЕЛЕННОСТЬ
-
     {
         id: "Q15",
-        text: "Какое из следующих ощущений кажется вам наиболее привлекательным?",
+        text: "Чего сейчас хочется больше всего?",
         conditions: { hunger: "unknown" },
         fact: "unknownProfile",
         options: [
-            {
-                label: "Сытно и недорого поесть. Тяжелая пища допустима",
-                value: "cheapFilling"
-            },
-            {
-                label: "Согреться, получить нежный вкус и избежать тяжести",
-                value: "warmLight"
-            },
-            {
-                label: "Получить яркие кислые и острые вкусовые ощущения. Высокая стоимость допустима",
-                value: "bright"
-            }
+            { label: "Хорошо насытиться", value: "cheapFilling" },
+            { label: "Согреться", value: "warmLight" },
+            { label: "Получить яркие вкусовые ощущения", value: "bright" }
         ]
-    }
+    },
+    {
+        id: "Q16",
+        text: "Насколько готовы к экспериментам?",
+        conditions: { P04: true, novelty: "careful" },
+        fact: "noveltyRisk",
+        options: [
+            { label: "Предпочитаю небольшие изменения", value: "low" },
+            { label: "Готов к совсем непривычным вкусам", value: "high" }
+        ]
+    },
+    {
+        id: "Q17",
+        text: "Как относитесь к остроте?",
+        conditions: { P06: true, noveltyProfile: "newTaste" },
+        fact: "noveltySpice",
+        options: [
+            { label: "Немного остроты — хорошо", value: "moderate" },
+            { label: "Не люблю острое", value: "none" },
+            { label: "Люблю очень острое", value: "hot" }
+        ]
+    },
+    {
+        id: "Q18",
+        text: "Какой вкус хотелось бы сохранить?",
+        conditions: { P06: true, noveltyProfile: "newFormat" },
+        fact: "noveltyTaste",
+        options: [
+            { label: "Привычный мясной вкус", value: "meat" },
+            { label: "Другой вкус", value: "other" }
+        ]
+    },
+    {
+        id: "Q19",
+        text: "Как долго предстоит ждать доставку?",
+        conditions: { P08: true, deliveryProfile: "burgerCompromise" },
+        fact: "deliveryTime",
+        options: [
+            { label: "Недолго", value: "short" },
+            { label: "Довольно долго", value: "long" },
+            { label: "Пока не знаю", value: "unknown" }
+        ]
+    },
+    {
+        id: "Q20",
+        text: "Какого вкуса сейчас хочется?",
+        conditions: { P08: true, deliveryProfile: "burgerCompromise", deliveryTime: "short" },
+        fact: "deliveryTaste",
+        options: [
+            { label: "Мясного с сыром", value: "meatCheese" },
+            { label: "Другого", value: "other" }
+        ]
+    },
+    {
+        id: "Q21",
+        text: "Какой вкус вам ближе?",
+        conditions: { P02: true, mediumProfile: "coldMild" },
+        fact: "coldTaste",
+        options: [
+            { label: "Нежный рыбно-сливочный", value: "fishCream" },
+            { label: "Другой вкус", value: "other" }
+        ]
+    },
+    {
+        id: "Q22",
+        text: "Какой вкус вам ближе?",
+        conditions: { P12: true },
+        fact: "intenseTaste",
+        options: [
+            { label: "Кислый и острый", value: "sourHot" },
+            { label: "Пряный, умеренно острый", value: "spicedModerate" },
+            { label: "Другой вкус", value: "other" }
+        ]
+    },
+    {
+        id: "Q23",
+        text: "Допустима ли тяжёлая пища?",
+        conditions: { P11: true, anyTaste: "cheapMeat" },
+        fact: "anyHeaviness",
+        options: [
+            { label: "Да, допустима", value: "allow" },
+            { label: "Нет, хочется чего-то полегче", value: "avoid" }
+        ]
+    },
+    {
+        id: "Q24",
+        text: "Какой вкус вам ближе?",
+        conditions: { P03: true, snackProfile: "coldFish" },
+        fact: "snackColdTaste",
+        options: [
+            { label: "Нежный рыбно-сливочный", value: "fishCream" },
+            { label: "Другой вкус", value: "other" }
+        ]
+    },
+    {
+        id: "Q25",
+        text: "Что удобнее для перекуса?",
+        conditions: { P03: true, snackProfile: "cheapMeatless" },
+        fact: "snackFormat",
+        options: [
+            { label: "Плотная еда", value: "dense" },
+            { label: "Жидкая еда", value: "liquid" }
+        ]
+    },
+    {
+        id: "Q26",
+        text: "Хочется ли мяса?",
+        conditions: { P03: true, snackProfile: "cheapMeatless", snackFormat: "dense" },
+        fact: "snackMeat",
+        options: [
+            { label: "Нет, можно без мяса", value: "no" },
+            { label: "Да, хочется мяса", value: "yes" }
+        ]
+    },
+    {
+        id: "Q27",
+        text: "Какой вкус хочется?",
+        conditions: { P13: true, warmSnackProfile: "liquid" },
+        fact: "warmSnackTaste",
+        options: [
+            { label: "Нежный и мягкий", value: "mild" },
+            { label: "Кислый и острый", value: "bright" },
+            { label: "Другой вкус", value: "other" }
+        ]
+    },
+    {
+        id: "Q28",
+        text: "Хочется ли мяса?",
+        conditions: { P13: true, warmSnackProfile: "denseMeatless" },
+        fact: "warmSnackMeat",
+        options: [
+            { label: "Нет, можно без мяса", value: "no" },
+            { label: "Да, хочется мяса", value: "yes" }
+        ]
+    },
+    {
+        id: "Q29",
+        text: "Важно ли избежать тяжести после еды?",
+        conditions: { hunger: "unknown", unknownProfile: "cheapFilling" },
+        fact: "unknownHeaviness",
+        options: [
+            { label: "Нет, тяжёлая пища допустима", value: "allow" },
+            { label: "Да, важно", value: "avoid" }
+        ]
+    },
+    {
+        id: "Q30",
+        text: "Какой вкус вам ближе?",
+        conditions: { hunger: "unknown", unknownProfile: "warmLight" },
+        fact: "unknownWarmTaste",
+        options: [
+            { label: "Нежный и мягкий", value: "mild" },
+            { label: "Другой вкус", value: "other" }
+        ]
+    },
+    {
+        id: "Q31",
+        text: "Какой яркий вкус хотелось бы?",
+        conditions: { hunger: "unknown", unknownProfile: "bright" },
+        fact: "unknownTaste",
+        options: [
+            { label: "Кислый и острый", value: "sourHot" },
+            { label: "Другой вкус", value: "other" }
+        ]
+    },
 ];

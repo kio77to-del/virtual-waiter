@@ -1,0 +1,479 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram name="Дерево консультации" id="revised">
+    <mxGraphModel grid="1" gridSize="10" page="0" pageWidth="7830" pageHeight="1459" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n0" value="Q01 · Насколько вы сейчас&#10;голодны?" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#E9F0FA;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="4376.25" y="100.0" width="292.5" height="66.0" />
+        </mxCell>
+        <mxCell id="n1" value="P01 · Высокая сытность&#10;Q02 · Важно ли избежать&#10;тяжести после еды?" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF3DC;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2414.25" y="280.75" width="277.5" height="85.5" />
+        </mxCell>
+        <mxCell id="n2" value="P04 · Сытность без&#10;чрезмерной тяжести&#10;Q03 · Хочется попробовать&#10;что-то новое?" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF3DC;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1417.5" y="497.5" width="294.0" height="105.0" />
+        </mxCell>
+        <mxCell id="n3" value="Q16 · Насколько готовы к&#10;экспериментам?" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF3DC;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="911.25" y="733.75" width="280.5" height="66.0" />
+        </mxCell>
+        <mxCell id="n4" value="P06 · Умеренная новизна&#10;Q04 · Что хотелось бы&#10;изменить в привычной еде?" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF3DC;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="614.25" y="931.0" width="298.5" height="85.5" />
+        </mxCell>
+        <mxCell id="n5" value="Q17 · Как относитесь к&#10;остроте?" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF3DC;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="301.5" y="1138.0" width="255.0" height="66.0" />
+        </mxCell>
+        <mxCell id="n6" value="D08 · Вок с курицей" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#E6F4EA;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30.0" y="1325.5" width="225.0" height="54.0" />
+        </mxCell>
+        <mxCell id="n7" value="Нет рекомендации" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F0F3F7;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="285.75" y="1325.5" width="217.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n8" value="Нет рекомендации" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F0F3F7;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="533.25" y="1325.5" width="217.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n9" value="Q18 · Какой вкус хотелось бы&#10;сохранить?" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF3DC;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="706.5" y="1138.0" width="318.0" height="66.0" />
+        </mxCell>
+        <mxCell id="n10" value="D05 · Хинкали" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#E6F4EA;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="780.75" y="1325.5" width="169.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n11" value="Нет рекомендации" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F0F3F7;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="989.25" y="1325.5" width="217.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n12" value="Нет рекомендации" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F0F3F7;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="942.75" y="946.75" width="217.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n13" value="P07 · Привычный формат&#10;Q05 · Какой формат сытного&#10;блюда вам ближе?" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF3DC;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1409.25" y="724.0" width="310.5" height="85.5" />
+        </mxCell>
+        <mxCell id="n14" value="D03 · Куриный шашлык" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#E6F4EA;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1190.25" y="946.75" width="259.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n15" value="D05 · Хинкали" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#E6F4EA;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1479.75" y="946.75" width="169.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n16" value="Нет рекомендации" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F0F3F7;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1679.25" y="946.75" width="217.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n17" value="P05 · Тяжесть допустима&#10;Q06 · Что важнее при выборе&#10;сытного блюда?" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF3DC;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2394.75" y="507.25" width="316.5" height="85.5" />
+        </mxCell>
+        <mxCell id="n18" value="P08 · Экономичный приём пищи&#10;Q07 · Что для вас важнее при&#10;доставке?" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF3DC;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2070.75" y="724.0" width="337.5" height="85.5" />
+        </mxCell>
+        <mxCell id="n19" value="D07 · Плов" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#E6F4EA;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1926.75" y="946.75" width="136.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n20" value="Q19 · Как долго предстоит&#10;ждать доставку?" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF3DC;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2094.0" y="940.75" width="291.0" height="66.0" />
+        </mxCell>
+        <mxCell id="n21" value="Q20 · Какого вкуса сейчас&#10;хочется?" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF3DC;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1815.0" y="1138.0" width="285.0" height="66.0" />
+        </mxCell>
+        <mxCell id="n22" value="D10 · Чизбургер" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#E6F4EA;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1748.25" y="1325.5" width="187.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n23" value="Нет рекомендации" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F0F3F7;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1965.75" y="1325.5" width="217.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n24" value="Нет рекомендации" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F0F3F7;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2130.75" y="1144.0" width="217.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n25" value="Нет рекомендации" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F0F3F7;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2378.25" y="1144.0" width="217.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n26" value="P09 · Приоритет вкуса&#10;Q08 · Какой вкус сейчас&#10;хочется сильнее?" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF3DC;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2570.25" y="724.0" width="265.5" height="85.5" />
+        </mxCell>
+        <mxCell id="n27" value="D06 · Хачапури по-аджарски" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#E6F4EA;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2414.25" y="946.75" width="307.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n28" value="D05 · Хинкали" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#E6F4EA;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2751.75" y="946.75" width="169.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n29" value="Нет рекомендации" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F0F3F7;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2951.25" y="946.75" width="217.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n30" value="P02 · Средняя сытность&#10;достаточна&#10;Q09 · Какой температуры&#10;хочется еду?" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF3DC;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="3981.75" y="271.0" width="280.5" height="105.0" />
+        </mxCell>
+        <mxCell id="n31" value="P10 · Горячая еда&#10;Q10 · Насколько выраженного&#10;вкуса хочется?" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF3DC;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="3192.75" y="507.25" width="325.5" height="85.5" />
+        </mxCell>
+        <mxCell id="n32" value="D01 · Тукмас" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#E6F4EA;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="3027.75" y="739.75" width="157.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n33" value="P12 · Яркий вкус&#10;Q11 · Что сейчас важнее?" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF3DC;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="3215.25" y="733.75" width="280.5" height="66.0" />
+        </mxCell>
+        <mxCell id="n34" value="Q22 · Какой вкус вам ближе?" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF3DC;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="3199.5" y="946.75" width="312.0" height="54.0" />
+        </mxCell>
+        <mxCell id="n35" value="D02 · Том-ям" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#E6F4EA;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="2909.25" y="1144.0" width="157.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n36" value="Нет рекомендации" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F0F3F7;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="3096.75" y="1144.0" width="217.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n37" value="Нет рекомендации" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F0F3F7;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="3344.25" y="1144.0" width="217.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n38" value="Q22 · Какой вкус вам ближе?" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF3DC;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="3718.5" y="946.75" width="312.0" height="54.0" />
+        </mxCell>
+        <mxCell id="n39" value="Нет рекомендации" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F0F3F7;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="3591.75" y="1144.0" width="217.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n40" value="D08 · Вок с курицей" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#E6F4EA;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="3840.0" y="1144.0" width="225.0" height="54.0" />
+        </mxCell>
+        <mxCell id="n41" value="Нет рекомендации" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F0F3F7;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="4095.75" y="1144.0" width="217.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n42" value="Q21 · Какой вкус вам ближе?" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF3DC;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="3733.5" y="523.0" width="312.0" height="54.0" />
+        </mxCell>
+        <mxCell id="n43" value="D09 · Филадельфия" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#E6F4EA;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="3526.5" y="739.75" width="222.0" height="54.0" />
+        </mxCell>
+        <mxCell id="n44" value="Нет рекомендации" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F0F3F7;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="3779.25" y="739.75" width="217.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n45" value="P11 · Выбор по вкусу&#10;Q12 · Какой вкус вам ближе?" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF3DC;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="4177.5" y="517.0" width="312.0" height="66.0" />
+        </mxCell>
+        <mxCell id="n46" value="D09 · Филадельфия" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#E6F4EA;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="4027.5" y="739.75" width="222.0" height="54.0" />
+        </mxCell>
+        <mxCell id="n47" value="Q23 · Допустима ли тяжёлая&#10;пища?" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF3DC;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="4280.25" y="733.75" width="310.5" height="66.0" />
+        </mxCell>
+        <mxCell id="n48" value="D07 · Плов" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#E6F4EA;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="4170.75" y="946.75" width="136.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n49" value="Нет рекомендации" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F0F3F7;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="4337.25" y="946.75" width="217.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n50" value="Нет рекомендации" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F0F3F7;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="4620.75" y="739.75" width="217.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n51" value="P03 · Перекус&#10;Q13 · Какой температуры&#10;хочется перекус?" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF3DC;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="5289.75" y="280.75" width="280.5" height="85.5" />
+        </mxCell>
+        <mxCell id="n52" value="P13 · Тёплый перекус&#10;Q14 · Какой формат тёплого&#10;перекуса ближе?" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF3DC;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="5105.25" y="507.25" width="307.5" height="85.5" />
+        </mxCell>
+        <mxCell id="n53" value="Q27 · Какой вкус хочется?" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF3DC;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="4869.0" y="739.75" width="285.0" height="54.0" />
+        </mxCell>
+        <mxCell id="n54" value="D01 · Тукмас" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#E6F4EA;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="4595.25" y="946.75" width="157.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n55" value="D02 · Том-ям" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#E6F4EA;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="4782.75" y="946.75" width="157.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n56" value="Нет рекомендации" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F0F3F7;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="4970.25" y="946.75" width="217.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n57" value="Q28 · Хочется ли мяса?" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF3DC;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="5184.75" y="739.75" width="256.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n58" value="D04 · Кыстыбый" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#E6F4EA;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="5218.5" y="946.75" width="189.0" height="54.0" />
+        </mxCell>
+        <mxCell id="n59" value="Нет рекомендации" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F0F3F7;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="5438.25" y="946.75" width="217.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n60" value="Q24 · Какой вкус вам ближе?" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF3DC;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="5443.5" y="523.0" width="312.0" height="54.0" />
+        </mxCell>
+        <mxCell id="n61" value="D09 · Филадельфия" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#E6F4EA;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="5472.0" y="739.75" width="222.0" height="54.0" />
+        </mxCell>
+        <mxCell id="n62" value="Нет рекомендации" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F0F3F7;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="5724.75" y="739.75" width="217.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n63" value="Q25 · Что удобнее для&#10;перекуса?" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF3DC;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="5976.0" y="517.0" width="249.0" height="66.0" />
+        </mxCell>
+        <mxCell id="n64" value="Q26 · Хочется ли мяса?" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF3DC;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="5972.25" y="739.75" width="256.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n65" value="D04 · Кыстыбый" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#E6F4EA;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="5889.0" y="946.75" width="189.0" height="54.0" />
+        </mxCell>
+        <mxCell id="n66" value="Нет рекомендации" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F0F3F7;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="6108.75" y="946.75" width="217.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n67" value="Нет рекомендации" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F0F3F7;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="6258.75" y="739.75" width="217.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n68" value="Q15 · Чего сейчас хочется&#10;больше всего?" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF3DC;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="6747.0" y="290.5" width="285.0" height="66.0" />
+        </mxCell>
+        <mxCell id="n69" value="Q29 · Важно ли избежать&#10;тяжести после еды?" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF3DC;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="6588.75" y="517.0" width="277.5" height="66.0" />
+        </mxCell>
+        <mxCell id="n70" value="D07 · Плов" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#E6F4EA;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="6506.25" y="739.75" width="136.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n71" value="Нет рекомендации" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F0F3F7;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="6672.75" y="739.75" width="217.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n72" value="Q30 · Какой вкус вам ближе?" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF3DC;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="6897.0" y="523.0" width="312.0" height="54.0" />
+        </mxCell>
+        <mxCell id="n73" value="D01 · Тукмас" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#E6F4EA;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="6920.25" y="739.75" width="157.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n74" value="Нет рекомендации" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F0F3F7;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="7107.75" y="739.75" width="217.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n75" value="Q31 · Какой яркий вкус&#10;хотелось бы?" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF3DC;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="7305.0" y="517.0" width="258.0" height="66.0" />
+        </mxCell>
+        <mxCell id="n76" value="D02 · Том-ям" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#E6F4EA;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="7355.25" y="739.75" width="157.5" height="54.0" />
+        </mxCell>
+        <mxCell id="n77" value="Нет рекомендации" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F0F3F7;strokeColor=#64748B;fontSize=17;fontColor=#292923;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="7542.75" y="739.75" width="217.5" height="54.0" />
+        </mxCell>
+        <mxCell id="e0" value="Немного остроты —&#10;хорошо&#10;R08" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n5" target="n6">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e1" value="Не люблю острое" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n5" target="n7">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e2" value="Люблю очень острое" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n5" target="n8">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e3" value="Вкус" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n4" target="n5">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e4" value="Привычный мясной вкус&#10;R09" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n9" target="n10">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e5" value="Другой вкус" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n9" target="n11">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e6" value="Формат блюда" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n4" target="n9">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e7" value="Предпочитаю небольшие&#10;изменения&#10;R06" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n3" target="n4">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e8" value="Готов к совсем&#10;непривычным вкусам" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n3" target="n12">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e9" value="Да, хочется&#10;разнообразия" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n2" target="n3">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e10" value="Мясо без плотного&#10;гарнира&#10;R10" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n13" target="n14">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e11" value="Мясо в мягком тесте&#10;R11" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n13" target="n15">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e12" value="Другой вариант" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n13" target="n16">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e13" value="Нет, хочется привычной&#10;еды&#10;R07" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n2" target="n13">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e14" value="Да, важно&#10;R04" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n1" target="n2">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e15" value="Сохранить качество&#10;блюда&#10;R14" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n18" target="n19">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e16" value="Мясного с сыром&#10;R15" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n21" target="n22">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e17" value="Другого" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n21" target="n23">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e18" value="Недолго" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n20" target="n21">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e19" value="Довольно долго" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n20" target="n24">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e20" value="Пока не знаю" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n20" target="n25">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e21" value="Вкус важнее сохранения&#10;текстуры" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n18" target="n20">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e22" value="Сэкономить&#10;R12" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n17" target="n18">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e23" value="Насыщенный сырный&#10;R16" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n26" target="n27">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e24" value="Сочный мясной&#10;R17" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n26" target="n28">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e25" value="Другой вкус" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n26" target="n29">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e26" value="Получить желаемый вкус&#10;R13" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n17" target="n26">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e27" value="Нет, это не&#10;принципиально&#10;R05" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n1" target="n17">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e28" value="Очень голоден&#10;R01" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n0" target="n1">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e29" value="Нежного и мягкого&#10;R21" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n31" target="n32">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e30" value="Кислый и острый&#10;R23" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n34" target="n35">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e31" value="Пряный, умеренно&#10;острый" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n34" target="n36">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e32" value="Другой вкус" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n34" target="n37">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e33" value="Яркость вкуса" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n33" target="n34">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e34" value="Кислый и острый" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n38" target="n39">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e35" value="Пряный, умеренно&#10;острый&#10;R24" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n38" target="n40">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e36" value="Другой вкус" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n38" target="n41">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e37" value="Дополнительная&#10;сытность" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n33" target="n38">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e38" value="Яркого и насыщенного&#10;R22" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n31" target="n33">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e39" value="Горячую&#10;R18" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n30" target="n31">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e40" value="Нежный рыбно-сливочный&#10;R19" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n42" target="n43">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e41" value="Другой вкус" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n42" target="n44">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e42" value="Прохладную" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n30" target="n42">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e43" value="Нежный рыбно-сливочный&#10;R25" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n45" target="n46">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e44" value="Да, допустима&#10;R26" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n47" target="n48">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e45" value="Нет, хочется чего-то&#10;полегче" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n47" target="n49">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e46" value="Насыщенный мясной" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n45" target="n47">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e47" value="Другой вкус" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n45" target="n50">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e48" value="Без разницы&#10;R20" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n30" target="n45">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e49" value="Умеренно голоден&#10;R02" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n0" target="n30">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e50" value="Нежный и мягкий&#10;R30" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n53" target="n54">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e51" value="Кислый и острый&#10;R32" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n53" target="n55">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e52" value="Другой вкус" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n53" target="n56">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e53" value="Жидкая еда" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n52" target="n53">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e54" value="Нет, можно без мяса&#10;R31" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n57" target="n58">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e55" value="Да, хочется мяса" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n57" target="n59">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e56" value="Плотная еда" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n52" target="n57">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e57" value="Тёплый или горячий&#10;R27" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n51" target="n52">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e58" value="Нежный рыбно-сливочный&#10;R28" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n60" target="n61">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e59" value="Другой вкус" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n60" target="n62">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e60" value="Прохладный" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n51" target="n60">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e61" value="Нет, можно без мяса&#10;R29" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n64" target="n65">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e62" value="Да, хочется мяса" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n64" target="n66">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e63" value="Плотная еда" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n63" target="n64">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e64" value="Жидкая еда" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n63" target="n67">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e65" value="Без разницы" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n51" target="n63">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e66" value="Хочу перекусить&#10;R03" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n0" target="n51">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e67" value="Нет, тяжёлая пища&#10;допустима&#10;R33" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n69" target="n70">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e68" value="Да, важно" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n69" target="n71">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e69" value="Хорошо насытиться" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n68" target="n69">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e70" value="Нежный и мягкий&#10;R34" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n72" target="n73">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e71" value="Другой вкус" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n72" target="n74">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e72" value="Согреться" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n68" target="n72">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e73" value="Кислый и острый&#10;R35" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n75" target="n76">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e74" value="Другой вкус" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n75" target="n77">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e75" value="Получить яркие&#10;вкусовые ощущения" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n68" target="n75">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e76" value="Не могу определиться" style="edgeStyle=none;rounded=0;html=0;endArrow=block;endFill=1;strokeColor=#64748B;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n0" target="n68">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="note" value="Виртуальный официант · 35 продукций. Номер R указан только на переходе, где правило сработало.&#10;Без номера — получение исходного факта. Бюджет проверяется отдельно; «не знаю» на уточнениях завершает консультацию." style="text;html=0;whiteSpace=wrap;fontSize=19;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="10" width="1800" height="70" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
